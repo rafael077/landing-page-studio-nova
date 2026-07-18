@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio Nova - Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="brand">Studio Nova</div>
+        <a href="#contato" class="nav-link">Fale Conosco</a>
+      </nav>
+
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Design e estratégia para marcas que querem crescer</p>
+          <h1>Transforme sua presença online em uma experiência memorável.</h1>
+          <p class="hero-text">
+            Criamos páginas modernas, funcionais e com foco em conversão para
+            impulsionar seu negócio.
+          </p>
+          <a href="#contato" class="btn">Saiba Mais</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="about" id="sobre">
+        <div class="card">
+          <h2>Sobre nós</h2>
+          <p>
+            Somos uma equipe apaixonada por branding, desenvolvimento web e
+            experiências digitais que conectam marcas ao público certo.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Por que escolher?</h2>
+          <p>
+            Soluções personalizadas, acabamento profissional e uma abordagem
+            simples para mostrar o seu valor em poucos segundos.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact" id="contato">
+        <h2>Entre em contato</h2>
+        <form id="contactForm">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" required />
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+          <label for="cep">CEP</label>
+          <div class="cep-group">
+            <input type="text" id="cep" name="cep" placeholder="Ex.: 01000-000" />
+            <button type="button" id="buscarCep" class="secondary-btn">Buscar CEP</button>
+          </div>
+
+          <label for="logradouro">Logradouro</label>
+          <input type="text" id="logradouro" name="logradouro" />
+
+          <label for="bairro">Bairro</label>
+          <input type="text" id="bairro" name="bairro" />
+
+          <label for="cidade">Cidade</label>
+          <input type="text" id="cidade" name="cidade" />
+
+          <label for="estado">Estado</label>
+          <input type="text" id="estado" name="estado" />
+
+          <button type="submit" class="btn full-width">Enviar</button>
+        </form>
+
+        <div id="mensagemRetorno" class="message" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
