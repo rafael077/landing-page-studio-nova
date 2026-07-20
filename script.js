@@ -42,6 +42,24 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  const toast = document.getElementById("toast");
+  const ctaButton = document.getElementById("ctaButton");
+
+  function showToast(message) {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("toast-show");
+    setTimeout(() => {
+      toast.classList.remove("toast-show");
+    }, 2800);
+  }
+
+  if (ctaButton) {
+    ctaButton.addEventListener("click", () => {
+      showToast("Vamos juntos para o cardápio da semana! 🌿");
+    });
+  }
+
   if (hero) {
     hero.addEventListener("mouseover", () => {
       hero.style.boxShadow = "inset 0 -10px 40px rgba(0,0,0,0.08)";

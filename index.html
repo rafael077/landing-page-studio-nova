@@ -7,7 +7,7 @@
     <title>RealFood | Restaurante da UFG</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -29,9 +29,10 @@
             Cardápios com sabor, variedade e orientação nutricional para estudantes e servidores da UFG.
           </p>
           <div class="hero-actions">
-            <a href="#cardapio" class="btn">Ver cardápio da semana</a>
+            <a id="ctaButton" href="#cardapio" class="btn">Ver cardápio da semana</a>
             <a href="#sobre" class="btn btn-secondary">Saiba mais</a>
           </div>
+          <p class="hero-note">Descubra refeições nutritivas, feitas para quem estuda e trabalha no campus.</p>
         </div>
         <div class="hero-card">
           <h3>Hoje no RealFood</h3>
@@ -63,6 +64,24 @@
           <article class="card">
             <h3>Sexta</h3>
             <p>Carne magra, arroz integral, legumes e salada.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-features">
+        <h2>Por que escolher RealFood?</h2>
+        <div class="cards-grid feature-grid">
+          <article class="card feature-card">
+            <h3>Alimentação equilibrada</h3>
+            <p>Nutricionistas planejam refeições completas com proteínas magras, fibras e vegetais frescos.</p>
+          </article>
+          <article class="card feature-card">
+            <h3>Variedade semanal</h3>
+            <p>Cardápio diverso todos os dias para você aproveitar refeições saborosas sem monotonia.</p>
+          </article>
+          <article class="card feature-card">
+            <h3>Conveniência UFG</h3>
+            <p>Localização central no campus, acessível e com horários pensados para sua rotina.</p>
           </article>
         </div>
       </section>
@@ -144,7 +163,7 @@
           <a href="https://www.google.com/maps?q=Campus+da+UFG+Goi%C3%A2nia" target="_blank" class="btn">Abrir no Google Maps</a>
         </div>
         <div class="map-card">
-          <iframe src="https://www.google.com/maps?q=Campus%20da%20UFG%20Goi%C3%A2nia&output=embed" loading="lazy" allowfullscreen></iframe>
+          <iframe title="Mapa do campus UFG Goiânia" src="https://www.google.com/maps?q=Campus%20da%20UFG%20Goi%C3%A2nia&output=embed" loading="lazy" allowfullscreen></iframe>
         </div>
       </section>
 
@@ -180,6 +199,7 @@
       <p>RealFood © 2026 — Restaurante da UFG</p>
     </footer>
 
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <script src="script.js"></script>
   </body>
 </html>
