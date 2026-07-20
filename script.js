@@ -1,47 +1,54 @@
-const form = document.getElementById("contactForm");
-const mensagemRetorno = document.getElementById("mensagemRetorno");
-const buscarCepButton = document.getElementById("buscarCep");
+document.addEventListener("DOMContentLoaded", () => {
+  const hero = document.querySelector(".hero");
+  const form = document.getElementById("contactForm");
+  const message = document.getElementById("mensagemRetorno");
+  const cepForm = document.getElementById("cepForm");
+  const cepInput = document.getElementById("cepInput");
+  const cepResultado = document.getElementById("cepResultado");
 
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-
-  const nome = document.getElementById("nome").value.trim();
-  const email = document.getElementById("email").value.trim();
-  const mensagem = document.getElementById("mensagem").value.trim();
-
-  if (!nome || !email || !mensagem) {
-    mensagemRetorno.textContent = "Preencha todos os campos antes de enviar.";
-    return;
+  if (form && message) {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const nome = document.getElementById("nome").value.trim();
+      const email = document.getElementById("email").value.trim();
+      message.textContent = `Obrigado, ${nome || "visitante"}! Sua mensagem foi enviada com sucesso.`;
+      message.style.color = "var(--primary-dark)";
+      form.reset();
+    });
   }
 
-  mensagemRetorno.textContent = `Obrigado, ${nome}! Sua mensagem foi enviada com sucesso.`;
-  form.reset();
-});
+  if (cepForm && cepInput && cepResultado) {
+    cepForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const cep = cepInput.value.replace(/\D/g, "");
+      if (cep.length !== 8) {
+        cepResultado.textContent = "Informe um CEP válido com 8 dígitos.";
+        return;
+      }
 
-buscarCepButton.addEventListener("click", async () => {
-  const cepInput = document.getElementById("cep");
-  const cep = cepInput.value.replace(/\D/g, "");
+      cepResultado.textContent = "Buscando...";
+      try {
+        const response = await fetch(`https://viacep.com.br/ws/${cep}/json/`);
+        const data = await response.json();
 
-  if (cep.length !== 8) {
-    mensagemRetorno.textContent = "Digite um CEP com 8 dígitos.";
-    return;
+        if (data.erro) {
+          cepResultado.textContent = "CEP não encontrado. Verifique e tente novamente.";
+        } else {
+          cepResultado.innerHTML = `CEP: <strong>${data.cep}</strong><br />Endereço: ${data.logradouro || "-"}, ${data.bairro || "-"} - ${data.localidade}/${data.uf}`;
+        }
+      } catch (error) {
+        cepResultado.textContent = "Não foi possível buscar o CEP. Tente novamente mais tarde.";
+      }
+    });
   }
 
-  try {
-    const response = await fetch(`https://viacep.com.br/ws/${cep}/json/`);
-    const data = await response.json();
+  if (hero) {
+    hero.addEventListener("mouseover", () => {
+      hero.style.boxShadow = "inset 0 -10px 40px rgba(0,0,0,0.08)";
+    });
 
-    if (data.erro) {
-      mensagemRetorno.textContent = "CEP não encontrado.";
-      return;
-    }
-
-    document.getElementById("logradouro").value = data.logradouro || "";
-    document.getElementById("bairro").value = data.bairro || "";
-    document.getElementById("cidade").value = data.localidade || "";
-    document.getElementById("estado").value = data.uf || "";
-    mensagemRetorno.textContent = "CEP encontrado com sucesso!";
-  } catch (error) {
-    mensagemRetorno.textContent = "Não foi possível buscar o CEP.";
+    hero.addEventListener("mouseout", () => {
+      hero.style.boxShadow = "none";
+    });
   }
 });

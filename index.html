@@ -3,90 +3,182 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Studio Nova - Landing Page</title>
+    <meta name="description" content="RealFood: restaurante universitário da UFG com cardápio saudável e serviços de contato e busca de CEP." />
+    <title>RealFood | Restaurante da UFG</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="hero">
       <nav class="nav">
-        <div class="brand">Studio Nova</div>
-        <a href="#contato" class="nav-link">Fale Conosco</a>
+        <div class="brand">RealFood</div>
+        <div class="nav-links">
+          <a href="#cardapio" class="nav-link">Cardápio</a>
+          <a href="#horarios" class="nav-link">Horários</a>
+          <a href="#localizacao" class="nav-link">Localização</a>
+        </div>
       </nav>
 
       <div class="hero-content">
-        <div>
-          <p class="eyebrow">Design e estratégia para marcas que querem crescer</p>
-          <h1>Transforme sua presença online em uma experiência memorável.</h1>
+        <div class="hero-text-box">
+          <p class="eyebrow">Restaurante universitário com alimentação saudável</p>
+          <h1>Alimentação balanceada para o seu dia.</h1>
           <p class="hero-text">
-            Criamos páginas modernas, funcionais e com foco em conversão para
-            impulsionar seu negócio.
+            Cardápios com sabor, variedade e orientação nutricional para estudantes e servidores da UFG.
           </p>
-          <a href="#contato" class="btn">Saiba Mais</a>
+          <div class="hero-actions">
+            <a href="#cardapio" class="btn">Ver cardápio da semana</a>
+            <a href="#sobre" class="btn btn-secondary">Saiba mais</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Hoje no RealFood</h3>
+          <p>Arroz, feijão, salada, frango grelhado e suco natural.</p>
         </div>
       </div>
     </header>
 
     <main>
-      <section class="about" id="sobre">
-        <div class="card">
-          <h2>Sobre nós</h2>
-          <p>
-            Somos uma equipe apaixonada por branding, desenvolvimento web e
-            experiências digitais que conectam marcas ao público certo.
-          </p>
-        </div>
-
-        <div class="card">
-          <h2>Por que escolher?</h2>
-          <p>
-            Soluções personalizadas, acabamento profissional e uma abordagem
-            simples para mostrar o seu valor em poucos segundos.
-          </p>
+      <section class="section" id="cardapio">
+        <h2>Cardápio da semana</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Segunda</h3>
+            <p>Arroz, feijão, legumes, peixe assado e fruta.</p>
+          </article>
+          <article class="card">
+            <h3>Terça</h3>
+            <p>Salada, frango grelhado, massa integral e vitamina.</p>
+          </article>
+          <article class="card">
+            <h3>Quarta</h3>
+            <p>Arroz, lentilha, omelete e suco verde.</p>
+          </article>
+          <article class="card">
+            <h3>Quinta</h3>
+            <p>Feijão tropeiro, legumes, salada e fruta da estação.</p>
+          </article>
+          <article class="card">
+            <h3>Sexta</h3>
+            <p>Carne magra, arroz integral, legumes e salada.</p>
+          </article>
         </div>
       </section>
 
-      <section class="contact" id="contato">
-        <h2>Entre em contato</h2>
-        <form id="contactForm">
-          <label for="nome">Nome</label>
-          <input type="text" id="nome" name="nome" required />
+      <section class="section" id="horarios">
+        <h2>Horários e funcionamento</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Funcionamento</h3>
+            <ul>
+              <li>Segunda a sexta: 11h30 às 14h30</li>
+              <li>Sábado: 11h30 às 13h30</li>
+              <li>Domingo: fechado</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Alimentos saudáveis</h3>
+            <p>Grãos integrais, legumes, verduras, proteínas magras e frutas.</p>
+          </article>
+          <article class="card">
+            <h3>Receita do dia</h3>
+            <p>Tigela de arroz integral com feijão, tomate, salada e frango grelhado.</p>
+          </article>
+        </div>
+      </section>
 
-          <label for="email">E-mail</label>
-          <input type="email" id="email" name="email" required />
+      <section class="section">
+        <h2>Receitas e dicas do RealFood</h2>
+        <div class="highlight-card">
+          <h3>Prato do dia: bowl saudável</h3>
+          <p>Base de arroz integral, feijão, legumes assados, tomate, alface e uma porção de frango grelhado.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Como preparar</h3>
+            <p>Use ingredientes frescos, cozinhe com pouca gordura e prefira temperos naturais.</p>
+          </article>
+          <article class="card">
+            <h3>Dica de prato</h3>
+            <p>Combine proteínas, carboidratos e verduras em cada refeição para um equilíbrio melhor.</p>
+          </article>
+          <article class="card">
+            <h3>Receita simples</h3>
+            <p>Salada de quinoa com legumes, tomate, pepino e azeite de oliva.</p>
+          </article>
+        </div>
+      </section>
 
-          <label for="mensagem">Mensagem</label>
-          <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+      <section class="section">
+        <div class="banner-visual">
+          <h2>Como funciona o RealFood?</h2>
+          <p>Os pratos são planejados por nutricionistas, com base em alimentação equilibrada, variedade e sabor.</p>
+        </div>
+      </section>
 
-          <label for="cep">CEP</label>
-          <div class="cep-group">
-            <input type="text" id="cep" name="cep" placeholder="Ex.: 01000-000" />
-            <button type="button" id="buscarCep" class="secondary-btn">Buscar CEP</button>
+      <section class="section">
+        <h2>Opinião dos estudantes</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <p>“As refeições são saborosas e sempre bem balanceadas.”</p>
+            <strong>— Ana, estudante</strong>
+          </article>
+          <article class="card">
+            <p>“A variedade do cardápio ajuda muito no dia a dia.”</p>
+            <strong>— João, aluno</strong>
+          </article>
+          <article class="card">
+            <p>“É ótimo ter opções nutritivas e acessíveis.”</p>
+            <strong>— Carla, professora</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="localizacao">
+        <h2>Localização</h2>
+        <div class="card localizacao-card">
+          <p><strong>Restaurante RealFood</strong><br />Campus da UFG, Goiânia - GO</p>
+          <p>Próximo ao bloco principal, com fácil acesso para estudantes e servidores.</p>
+          <a href="https://www.google.com/maps?q=Campus+da+UFG+Goi%C3%A2nia" target="_blank" class="btn">Abrir no Google Maps</a>
+        </div>
+        <div class="map-card">
+          <iframe src="https://www.google.com/maps?q=Campus%20da%20UFG%20Goi%C3%A2nia&output=embed" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="about-contact-card">
+          <div class="about-block">
+            <h2>Sobre o RealFood</h2>
+            <p>O RealFood é um espaço da UFG pensado para oferecer refeições equilibradas, saborosas e acessíveis para estudantes e servidores, com foco em saúde e bem-estar.</p>
           </div>
-
-          <label for="logradouro">Logradouro</label>
-          <input type="text" id="logradouro" name="logradouro" />
-
-          <label for="bairro">Bairro</label>
-          <input type="text" id="bairro" name="bairro" />
-
-          <label for="cidade">Cidade</label>
-          <input type="text" id="cidade" name="cidade" />
-
-          <label for="estado">Estado</label>
-          <input type="text" id="estado" name="estado" />
-
-          <button type="submit" class="btn full-width">Enviar</button>
-        </form>
-
-        <div id="mensagemRetorno" class="message" aria-live="polite"></div>
+          <div class="contact-block">
+            <h3>Fale com a equipe</h3>
+            <form id="contactForm" class="contact-form">
+              <input type="text" id="nome" placeholder="Seu nome" required />
+              <input type="email" id="email" placeholder="Seu e-mail" required />
+              <textarea id="mensagem" rows="4" placeholder="Sua mensagem" required></textarea>
+              <button type="submit" class="btn">Enviar</button>
+            </form>
+            <div class="cep-card">
+              <h4>Busca rápida de CEP</h4>
+              <form id="cepForm" class="cep-form">
+                <input type="text" id="cepInput" placeholder="Digite seu CEP (apenas números)" maxlength="8" pattern="\d*" />
+                <button type="submit" class="btn btn-secondary">Buscar CEP</button>
+              </form>
+              <p id="cepResultado" class="message"></p>
+            </div>
+            <p id="mensagemRetorno" class="message"></p>
+          </div>
+        </div>
       </section>
     </main>
+
+    <footer class="footer">
+      <p>RealFood © 2026 — Restaurante da UFG</p>
+    </footer>
 
     <script src="script.js"></script>
   </body>
